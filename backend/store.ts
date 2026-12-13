@@ -2,7 +2,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import crypto from 'node:crypto';
 import { createClient, type SupabaseClient } from '@supabase/supabase-js';
-import { createSeedDatabase } from './seed';
+import { createSeedDatabase } from './seed.js';
 import type {
   AdminAccount,
   DokumentasiItem,
