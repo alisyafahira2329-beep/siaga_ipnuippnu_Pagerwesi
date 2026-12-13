@@ -13,10 +13,9 @@ import {
   verifyPassword,
   verifySessionToken,
   type AuthenticatedRequest,
-} from './auth';
-import { isSupabaseConfigured, store } from './store';
-import type { PublicAdminInfo, StatusKegiatan, StatusPengumuman, StatusSurat, SumberKegiatan } from './types';
-
+} from './auth.js';
+import { isSupabaseConfigured, store } from './store.js';
+import type { PublicAdminInfo, StatusKegiatan, StatusPengumuman, StatusSurat, SumberKegiatan } from './types.js';
 function cleanStr(val: unknown, maxLen = 5000): string {
   if (typeof val !== 'string') return '';
   return val.trim().slice(0, maxLen);
