@@ -1,0 +1,6 @@
+{
+  "name": "SIAGA IPNU-IPPNU Desa Pagerwesi",
+  "description": "Sistem Informasi Agenda dan Kegiatan Pimpinan Ranting IPNU-IPPNU Desa Pagerwesi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
